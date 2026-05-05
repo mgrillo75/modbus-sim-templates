@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/client">
+        <file>icons/mbclient.ico</file>
+        <file>icons/scanner.png</file>
+        <file>icons/sendmessage.png</file>
+        <file>icons/sendbytes.png</file>
+    </qresource>
+    <qresource prefix="/"/>
+</RCC>

@@ -1,0 +1,76 @@
+# C++ objects and libs
+*.slo
+*.lo
+*.o
+*.a
+*.la
+*.lai
+*.so
+*.dll
+*.lib
+*.exe
+
+# Qt-es
+object_script.*.Release
+object_script.*.Debug
+*_plugin_import.cpp
+/.qmake.cache
+/.qmake.stash
+/.qtc_clangd
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.moc
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.qmlc
+*.jsc
+*.qch
+*.qhc
+Makefile*
+*build-*
+debug
+release
+
+# Qt unit tests
+target_wrapper.*
+
+# QtCreator
+*.autosave
+.qtc_clangd
+
+# QtCreator Qml
+*.qmlproject.user
+*.qmlproject.user.*
+
+# QtCreator CMake
+CMakeLists.txt.user*
+
+# Visual Studio
+.vs
+out
+CMakePresets.json
+CMakeUserPresets.json
+
+# Python
+.pytest_cache
+__pycache__
+
+.claude
+.directory
+*.cmd
+*.bat
+*.qmake.stash
+*.idx
+*.rc
+*.qtds
+*.ts text eol=lf
+src/res/license.txt
+/docs/PROJECT_SUMMARY.md
+/docs/README.md
+/docs/SITE_STRUCTURE.md
+/docs/DEPLOYMENT.md
+/AGENTS.md

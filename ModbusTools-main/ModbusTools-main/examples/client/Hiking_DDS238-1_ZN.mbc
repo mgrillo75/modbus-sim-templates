@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="0.5.0" editnum="2">
+    <name>Hiking_DDS238-1_ZN</name>
+    <author>serhmarch</author>
+    <comment>Project to work with energy meter Hiking DDS238-1 ZN. 
+All 32-bit values have MSR (Most Signified Register) at first. 
+So this setting was defined in Device Settings (Advanced&gt;Register Order)
+</comment>
+    <ports>
+        <port>
+            <flowControl>No</flowControl>
+            <port>502</port>
+            <name>Port</name>
+            <maxconn>10</maxconn>
+            <type>RTU</type>
+            <serialPortName>COM3</serialPortName>
+            <stopBits>1</stopBits>
+            <isBroadcastEnabled>true</isBroadcastEnabled>
+            <host>localhost</host>
+            <timeoutFirstByte>1000</timeoutFirstByte>
+            <baudRate>9600</baudRate>
+            <timeoutInterByte>50</timeoutInterByte>
+            <dataBits>8</dataBits>
+            <parity>No</parity>
+            <timeout>3000</timeout>
+        </port>
+    </ports>
+    <devices>
+        <device>
+            <byteArrayFormat>Hex</byteArrayFormat>
+            <byteArraySeparator>\s</byteArraySeparator>
+            <maxReadCoils>2040</maxReadCoils>
+            <maxReadDiscreteInputs>2040</maxReadDiscreteInputs>
+            <maxReadHoldingRegisters>127</maxReadHoldingRegisters>
+            <maxReadInputRegisters>127</maxReadInputRegisters>
+            <maxWriteMultipleCoils>2040</maxWriteMultipleCoils>
+            <maxWriteMultipleRegisters>127</maxWriteMultipleRegisters>
+            <name>Hiking DDS238-1 ZN</name>
+            <portName>Port</portName>
+            <registerOrder>R3R2R1R0</registerOrder>
+            <stringEncoding>UTF-8</stringEncoding>
+            <stringLengthType>ZerroEnded</stringLengthType>
+            <swapBytes>SwapNo</swapBytes>
+            <unit>1</unit>
+        </device>
+    </devices>
+    <dataviews>
+        <dataview name="dataView1" period="1000">
+            <addressNotation>Default</addressNotation>
+            <useDefaultColumns>1</useDefaultColumns>
+            <columns>Device;Address;Format;Comment;Value;Period;Status;Timestamp</columns>
+            <enableProcessing>1</enableProcessing>
+            <item>
+                <device>Hiking DDS238-1 ZN</device>
+                <address>400001</address>
+                <byteArrayFormat>DefaultDigitalFormat</byteArrayFormat>
+                <byteArraySeparator>\s</byteArraySeparator>
+                <comment>Total Energy (daW*h, W*h*10)</comment>
+                <format>UDec32</format>
+                <period>1000</period>
+                <registerOrder>DefaultRegisterOrder</registerOrder>
+                <stringEncoding>DefaultStringEncoding</stringEncoding>
+                <stringLengthType>DefaultStringLengthType</stringLengthType>
+                <swapBytes>SwapNo</swapBytes>
+                <value>48224</value>
+                <variableLength>20</variableLength>
+            </item>
+            <item>
+                <device>Hiking DDS238-1 ZN</device>
+                <address>400009</address>
+                <byteArrayFormat>DefaultDigitalFormat</byteArrayFormat>
+                <byteArraySeparator>\s</byteArraySeparator>
+                <comment>Export Energy (daW*h, W*h*10)</comment>
+                <format>UDec32</format>
+                <period>1000</period>
+                <registerOrder>DefaultRegisterOrder</registerOrder>
+                <stringEncoding>DefaultStringEncoding</stringEncoding>
+                <stringLengthType>DefaultStringLengthType</stringLengthType>
+                <swapBytes>SwapNo</swapBytes>
+                <value>1</value>
+                <variableLength>20</variableLength>
+            </item>
+            <item>
+                <device>Hiking DDS238-1 ZN</device>
+                <address>400011</address>
+                <byteArrayFormat>DefaultDigitalFormat</byteArrayFormat>
+                <byteArraySeparator>\s</byteArraySeparator>
+                <comment>Import Energy (daW*h, W*h*10)</comment>
+                <format>UDec32</format>
+                <period>1000</period>
+                <registerOrder>DefaultRegisterOrder</registerOrder>
+                <stringEncoding>DefaultStringEncoding</stringEncoding>
+                <stringLengthType>DefaultStringLengthType</stringLengthType>
+                <swapBytes>SwapNo</swapBytes>
+                <value>48223</value>
+                <variableLength>20</variableLength>
+            </item>
+            <item>
+                <device>Hiking DDS238-1 ZN</device>
+                <address>400013</address>
+                <byteArrayFormat>DefaultDigitalFormat</byteArrayFormat>
+                <byteArraySeparator>\s</byteArraySeparator>
+                <comment>Voltage (dV, V*10)</comment>
+                <format>UDec16</format>
+                <period>1000</period>
+                <registerOrder>DefaultRegisterOrder</registerOrder>
+                <stringEncoding>DefaultStringEncoding</stringEncoding>
+                <stringLengthType>DefaultStringLengthType</stringLengthType>
+                <swapBytes>SwapNo</swapBytes>
+                <value>2257</value>
+                <variableLength>20</variableLength>
+            </item>
+            <item>
+                <device>Hiking DDS238-1 ZN</device>
+                <address>400014</address>
+                <byteArrayFormat>DefaultDigitalFormat</byteArrayFormat>
+                <byteArraySeparator>\s</byteArraySeparator>
+                <comment>Current (cA, A*100)</comment>
+                <format>UDec16</format>
+                <period>1000</period>
+                <registerOrder>DefaultRegisterOrder</registerOrder>
+                <stringEncoding>DefaultStringEncoding</stringEncoding>
+                <stringLengthType>DefaultStringLengthType</stringLengthType>
+                <swapBytes>SwapNo</swapBytes>
+                <value>0</value>
+                <variableLength>20</variableLength>
+            </item>
+            <item>
+                <device>Hiking DDS238-1 ZN</device>
+                <address>400015</address>
+                <byteArrayFormat>DefaultDigitalFormat</byteArrayFormat>
+                <byteArraySeparator>\s</byteArraySeparator>
+                <comment>Active power (W)</comment>
+                <format>UDec16</format>
+                <period>1000</period>
+                <registerOrder>DefaultRegisterOrder</registerOrder>
+                <stringEncoding>DefaultStringEncoding</stringEncoding>
+                <stringLengthType>DefaultStringLengthType</stringLengthType>
+                <swapBytes>SwapNo</swapBytes>
+                <value>0</value>
+                <variableLength>20</variableLength>
+            </item>
+            <item>
+                <device>Hiking DDS238-1 ZN</device>
+                <address>400016</address>
+                <byteArrayFormat>DefaultDigitalFormat</byteArrayFormat>
+                <byteArraySeparator>\s</byteArraySeparator>
+                <comment>Reactive Power (W)</comment>
+                <format>UDec16</format>
+                <period>1000</period>
+                <registerOrder>DefaultRegisterOrder</registerOrder>
+                <stringEncoding>DefaultStringEncoding</stringEncoding>
+                <stringLengthType>DefaultStringLengthType</stringLengthType>
+                <swapBytes>SwapNo</swapBytes>
+                <value>0</value>
+                <variableLength>20</variableLength>
+            </item>
+            <item>
+                <device>Hiking DDS238-1 ZN</device>
+                <address>400017</address>
+                <byteArrayFormat>DefaultDigitalFormat</byteArrayFormat>
+                <byteArraySeparator>\s</byteArraySeparator>
+                <comment>PF (power factor)</comment>
+                <format>UDec16</format>
+                <period>1000</period>
+                <registerOrder>DefaultRegisterOrder</registerOrder>
+                <stringEncoding>DefaultStringEncoding</stringEncoding>
+                <stringLengthType>DefaultStringLengthType</stringLengthType>
+                <swapBytes>SwapNo</swapBytes>
+                <value>1000</value>
+                <variableLength>20</variableLength>
+            </item>
+            <item>
+                <device>Hiking DDS238-1 ZN</device>
+                <address>400018</address>
+                <byteArrayFormat>DefaultDigitalFormat</byteArrayFormat>
+                <byteArraySeparator>\s</byteArraySeparator>
+                <comment>Frequency (cHz, Hz*100)</comment>
+                <format>UDec16</format>
+                <period>1000</period>
+                <registerOrder>DefaultRegisterOrder</registerOrder>
+                <stringEncoding>DefaultStringEncoding</stringEncoding>
+                <stringLengthType>DefaultStringLengthType</stringLengthType>
+                <swapBytes>SwapNo</swapBytes>
+                <value>4999</value>
+                <variableLength>20</variableLength>
+            </item>
+            <item>
+                <device>Hiking DDS238-1 ZN</device>
+                <address>400022</address>
+                <byteArrayFormat>DefaultDigitalFormat</byteArrayFormat>
+                <byteArraySeparator>\s</byteArraySeparator>
+                <comment>Octet:Hi-Unit,Lo-Baud:1=9600,2=4800,3=2400,4=1200</comment>
+                <format>Hex16</format>
+                <period>1000</period>
+                <registerOrder>DefaultRegisterOrder</registerOrder>
+                <stringEncoding>DefaultStringEncoding</stringEncoding>
+                <stringLengthType>DefaultStringLengthType</stringLengthType>
+                <swapBytes>SwapNo</swapBytes>
+                <value>0101</value>
+                <variableLength>20</variableLength>
+            </item>
+            <item>
+                <device>Hiking DDS238-1 ZN</device>
+                <address>400023</address>
+                <byteArrayFormat>DefaultDigitalFormat</byteArrayFormat>
+                <byteArraySeparator>\s</byteArraySeparator>
+                <comment>Trip Energy (daW*h, W*h*10)</comment>
+                <format>UDec32</format>
+                <period>1000</period>
+                <registerOrder>DefaultRegisterOrder</registerOrder>
+                <stringEncoding>DefaultStringEncoding</stringEncoding>
+                <stringLengthType>DefaultStringLengthType</stringLengthType>
+                <swapBytes>SwapNo</swapBytes>
+                <value>0</value>
+                <variableLength>20</variableLength>
+            </item>
+        </dataview>
+    </dataviews>
+    <windows>0d0000006461743a6461746156696577310a0000000000000000000000820600000b020000</windows>
+</project>

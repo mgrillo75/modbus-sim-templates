@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/server">
+        <file>icons/mbserver.ico</file>
+        <file>icons/greenmark.ico</file>
+    </qresource>
+</RCC>
